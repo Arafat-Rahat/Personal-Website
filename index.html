@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arafat Karim Rahat | Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons -->
+    <script type="module" src="https://unpkg.com/lucide@latest"></script>
+    <!-- Google Font: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom Tailwind Configuration */
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'dark-bg': '#0A0A0A',
+                        'dark-card': '#1C1C1C',
+                        'accent': '#00BFFF', /* Deep Sky Blue for a modern look */
+                        'accent-dark': '#00A0D8',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    keyframes: {
+                        'neon-pulse': {
+                            '0%, 100%': { 'text-shadow': '0 0 5px #00BFFF, 0 0 10px #00BFFF' },
+                            '50%': { 'text-shadow': '0 0 10px #00BFFF, 0 0 20px #00BFFF, 0 0 30px #00A0D8' },
+                        }
+                    },
+                    animation: {
+                        'neon-pulse': 'neon-pulse 3s ease-in-out infinite',
+                    }
+                }
+            }
+        }
+        /* Base styling for dark theme and smooth scrolling */
+        body {
+            background-color: #0A0A0A;
+            color: #E0E0E0;
+            scroll-behavior: smooth;
+        }
+        /* Custom scrollbar styling (optional but looks good on dark themes) */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1C1C1C;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #00BFFF;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #00A0D8;
+        }
+    </style>
+</head>
+<body class="font-sans">
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-dark-bg/95 backdrop-blur-md shadow-lg border-b border-accent/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo/Name -->
+                <a href="#" class="text-xl font-bold text-accent hover:text-white transition duration-300">
+                    AK Rahat<span class="text-white text-sm font-normal ml-1"></span>
+                </a>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-gray-300 hover:text-accent transition duration-300 font-medium">About</a>
+                    <a href="#skills" class="text-gray-300 hover:text-accent transition duration-300 font-medium">Acheivements</a>
+                    <a href="#projects" class="text-gray-300 hover:text-accent transition duration-300 font-medium">Skills</a>
+                    <a href="#contact" class="px-3 py-1.5 border border-accent text-accent rounded-lg hover:bg-accent hover:text-dark-bg transition duration-300 font-semibold">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden text-gray-300 hover:text-accent focus:outline-none">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-dark-bg pb-2">
+            <a href="#about" class="block px-3 py-2 text-base font-medium text-gray-300 hover:bg-dark-card hover:text-accent">About</a>
+            <a href="#Acheivements" class="block px-3 py-2 text-base font-medium text-gray-300 hover:bg-dark-card hover:text-accent">Acheivements</a>
+            <a href="#Skills" class="block px-3 py-2 text-base font-medium text-gray-300 hover:bg-dark-card hover:text-accent">Skills</a>
+            <a href="#contact" class="block px-3 py-2 text-base font-medium text-accent hover:bg-dark-card border-t border-accent/20 mt-1">Contact</a>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto">
+
+        <!-- 1. Hero Section -->
+        <section id="hero" class="py-24 md:py-32 flex flex-col md:flex-row items-center justify-between px-4 sm:px-6 lg:px-8 min-h-[80vh]">
+            <div class="md:w-3/5 text-center md:text-left">
+                <p class="text-lg text-accent mb-4 font-semibold uppercase tracking-widest">Hello, I'm</p>
+                <h1 class="text-5xl sm:text-7xl lg:text-8xl font-extrabold text-white leading-tight mb-4">
+                    Arafat Karim <span class="block text-accent animate-neon-pulse">Rahat</span>
+                </h1>
+ 
+                <div class="flex justify-center md:justify-start space-x-4">
+                    <a href="#projects" class="bg-accent text-dark-bg font-bold py-3 px-8 rounded-full shadow-lg hover:bg-accent-dark transition duration-300 transform hover:scale-105">
+                        View Hobbies and Skills
+                    </a>
+                    <a href="#contact" class="border-2 border-accent text-accent font-bold py-3 px-8 rounded-full hover:bg-accent/10 transition duration-300 transform hover:scale-105">
+                        Get In Touch
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Placeholder Image/Avatar -->
+            <div class="md:w-2/5 mt-12 md:mt-0 flex justify-center">
+                <div class="w-64 h-64 md:w-80 md:h-80 bg-dark-card border-4 border-accent rounded-full flex items-center justify-center shadow-2xl shadow-accent/30 overflow-hidden">
+                    <i data-lucide="code-xml" class="w-32 h-32 text-accent opacity-70"></i>
+                      
+                    <img src="/rahat1.PNG" alt="Profile Picture" class="w-full h-full object-cover">
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Separator -->
+        <div class="h-px w-3/4 mx-auto bg-accent/20 my-8 rounded-full"></div>
+
+
+        <!-- 2. About Section -->
+        <section id="about" class="py-20 px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white">
+                About <span class="text-accent">Me</span>
+            </h2>
+            <div class="max-w-4xl mx-auto bg-dark-card p-8 md:p-12 rounded-xl shadow-2xl border border-accent/20">
+                <p class="text-lg text-gray-300 mb-6 leading-relaxed">
+                    I am Arafat Karim Rahat, a spirited Class XI student at St. Joseph Higher Secondary School. Driven by a profound passion for science, I excel in creating innovative science projects and rigorously training for Olympiads.  I'm a key member of the school's math club (JMC), balancing my academic pursuits with the practical skills of programming. My intellectual curiosity is deeply rooted in the fields of medicine and chemistry, which I hope to pursue professionally. I am constantly seeking challenges, blending hands-on experimentation with theoretical knowledge.
+                </p>
+            </div>
+        </section>
+
+        <!-- 3. Skills Section -->
+        <section id="skills" class="py-20 px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white">
+                My <span class="text-accent">Acheivements</span>
+            </h2>
+            <div class="max-w-5xl mx-auto grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6">
+                
+                <!-- Skill Card Template -->
+                <div class="skill-card bg-dark-card p-6 rounded-lg shadow-xl border border-transparent hover:border-accent transition duration-300 transform hover:-translate-y-1">
+                    <i data-lucide="react" class="w-8 h-8 text-accent mb-3"></i>
+                    <h3 class="text-xl font-semibold text-white">Clubbing</h3>
+                    <p class="text-sm text-gray-400">Vice President of JMC 24/25
+                        General Secretary of JMC 23/24
+                    </p>
+                </div>
+
+                <div class="skill-card bg-dark-card p-6 rounded-lg shadow-xl border border-transparent hover:border-accent transition duration-300 transform hover:-translate-y-1">
+                    <i data-lucide="figma" class="w-8 h-8 text-accent mb-3"></i>
+                    <h3 class="text-xl font-semibold text-white">National Science Project Competition Camper 2024</h3>
+                    <p class="text-sm text-gray-400"></p>
+                </div>
+
+                <div class="skill-card bg-dark-card p-6 rounded-lg shadow-xl border border-transparent hover:border-accent transition duration-300 transform hover:-translate-y-1">
+                    <i data-lucide="database" class="w-8 h-8 text-accent mb-3"></i>
+                    <h3 class="text-xl font-semibold text-white">Successful Project</h3>
+                    <p class="text-sm text-gray-400">Smart Wheelchair with AI features.</p>
+                </div>
+                
+                <div class="skill-card bg-dark-card p-6 rounded-lg shadow-xl border border-transparent hover:border-accent transition duration-300 transform hover:-translate-y-1">
+                    <i data-lucide="server" class="w-8 h-8 text-accent mb-3"></i>
+                    <h3 class="text-xl font-semibold text-white">Head of Operation Kytalist.xyz</h3>
+                    <p class="text-sm text-gray-400"></p>
+                </div>
+
+                <div class="skill-card bg-dark-card p-6 rounded-lg shadow-xl border border-transparent hover:border-accent transition duration-300 transform hover:-translate-y-1">
+                    <i data-lucide="tailwind" class="w-8 h-8 text-accent mb-3"></i>
+                    <h3 class="text-xl font-semibold text-white">Book Based Quiz</h3>
+                    <p class="text-sm text-gray-400"> Champion (2024) JWC <br>Runnersup (2021) JLRC <br> Runnersup (2019) JLRC</p>
+                </div>
+
+                <div class="skill-card bg-dark-card p-6 rounded-lg shadow-xl border border-transparent hover:border-accent transition duration-300 transform hover:-translate-y-1">
+                    <i data-lucide="git-branch" class="w-8 h-8 text-accent mb-3"></i>
+                    <h3 class="text-xl font-semibold text-white">Movie Quiz</h3>
+                    <p class="text-sm text-gray-400">Champion (2018) Scintilla <br> Runnersup (2019) Scintilla</p>
+                </div>
+                
+                <div class="skill-card bg-dark-card p-6 rounded-lg shadow-xl border border-transparent hover:border-accent transition duration-300 transform hover:-translate-y-1">
+                    <i data-lucide="typescript" class="w-8 h-8 text-accent mb-3"></i>
+                    <h3 class="text-xl font-semibold text-white">Tresure Hunt</h3>
+                    <p class="text-sm text-gray-400">Champion (2023) JWC <br> 3rd GSC Science Fest</p>
+                </div>
+
+                <div class="skill-card bg-dark-card p-6 rounded-lg shadow-xl border border-transparent hover:border-accent transition duration-300 transform hover:-translate-y-1">
+                    <i data-lucide="cloud" class="w-8 h-8 text-accent mb-3"></i>
+                    <h3 class="text-xl font-semibold text-white">Scrapbook</h3>
+                    <p class="text-sm text-gray-400">3rd (2017) Scintilla <br> 2nd (2018) Scintilla <br> 1st (2019) Scintilla <br> 1st (2022) Scintilla</p>
+                </div>
+                <div class="skill-card bg-dark-card p-6 rounded-lg shadow-xl border border-transparent hover:border-accent transition duration-300 transform hover:-translate-y-1">
+                    <i data-lucide="cloud" class="w-8 h-8 text-accent mb-3"></i>
+                    <h3 class="text-xl font-semibold text-white">Project Display</h3>
+                    <p class="text-sm text-gray-400">2nd (2017) Scintilla <br> 1st (2019) Scintilla <br> 1st (2024) Scintilla</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 4. Projects Section -->
+        <section id="projects" class="py-20 px-4 sm:px-6 lg:px-8 bg-dark-card/50">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white">
+                Hobbies  <span class="text-accent"> and Skills</span>
+            </h2>
+            <div class="max-w-6xl mx-auto space-y-12">
+                
+                <!-- Project 1 -->
+                <div class="bg-dark-card p-6 md:p-8 rounded-xl shadow-2xl border border-accent/20 flex flex-col lg:flex-row items-center transition duration-500 hover:shadow-accent/40">
+                    
+                    <div class="lg:w-2/3">
+                        <h3 class="text-2xl font-bold text-white mb-2">Travelling | Reading Books | Numismatics </h3>
+                        <p class="text-accent text-sm mb-4 font-medium">Books I've Read ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ Numismatics Collection:</p>
+                        <p class="text-gray-300 mb-4">
+                            <ul> 
+                                <li>Pother Pachali‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎American Dollar</li>
+                                <li>Deshe Bideshe ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ Canadian Dolalr</li>
+                                <li>Forest Gump‎ ‎ ‎ ‎ ‎‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎‎‎‎‎‎‎Australian Dollar</li>
+                                <li>The Silent Paitent‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ Pakistani Rupee</li>
+                                <li>The Book Theif ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ Indian Rupee</li>
+                                <li>1984 etc.</li>
+                             </ul>
+
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-dark-card p-6 md:p-8 rounded-xl shadow-2xl border border-accent/20 flex flex-col lg:flex-row-reverse items-center transition duration-500 hover:shadow-accent/40">
+                    <div class="lg:w-2/3 lg:text-right">
+                        <h3 class="text-2xl font-bold text-white mb-2">Skills</h3>
+                        <p class="text-accent text-sm mb-4 font-medium">HTML, Tailwind CSS, Powerpoint, MS Excel, MS Office, MS Access, Toungue Twister</p>
+                        <p class="text-gray-300 mb-4">
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 5. Contact Section -->
+        <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white">
+                Let's <span class="text-accent">Connect</span>
+            </h2>
+            <div class="max-w-2xl mx-auto bg-dark-card p-8 rounded-xl shadow-2xl border border-accent/20">
+                <p class="text-lg text-gray-300 text-center mb-6">
+                    Have a project idea or just want to say hi? Send me a message!
+                </p>
+                
+                <!-- Contact Form Placeholder -->
+                <form onsubmit="event.preventDefault(); showMessage();" class="space-y-4">
+                    <input type="text" placeholder="Your Name" class="w-full p-3 bg-dark-bg border border-gray-600 rounded-lg focus:border-accent focus:ring focus:ring-accent/50 text-white" required>
+                    <input type="email" placeholder="Your Email" class="w-full p-3 bg-dark-bg border border-gray-600 rounded-lg focus:border-accent focus:ring focus:ring-accent/50 text-white" required>
+                    <textarea placeholder="Your Message" rows="4" class="w-full p-3 bg-dark-bg border border-gray-600 rounded-lg focus:border-accent focus:ring focus:ring-accent/50 text-white" required></textarea>
+                    <button type="submit" class="w-full bg-accent text-dark-bg font-bold py-3 rounded-lg hover:bg-accent-dark transition duration-300 transform hover:scale-[1.01]">
+                        Send Message
+                    </button>
+                </form>
+
+                
+            </div>
+        </section>
+
+        <!-- Message Box for Form Submission -->
+        <div id="message-box" class="fixed bottom-4 right-4 bg-green-600 text-white p-4 rounded-lg shadow-xl hidden transition-all duration-300 transform" role="alert">
+            <div class="flex items-center space-x-2">
+                <i data-lucide="check-circle" class="w-5 h-5"></i>
+                <p class="font-semibold">Message Sent!</p>
+            </div>
+            <p class="text-sm mt-1">Thank you for reaching out. I'll be in touch soon.</p>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark-card mt-16 py-6 border-t border-accent/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-400 text-sm">
+            <p>&copy; <span id="current-year"></span> Arafat Karim Rahat. All rights reserved.</p>
+            <p class="mt-1">Designed and Built with <span class="text-accent">Tailwind CSS</span>.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Dynamic Footer Year
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+        
+        // Mobile Menu Toggle Logic
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            // Change icon from menu to x
+            const icon = mobileMenuButton.querySelector('i');
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.setAttribute('data-lucide', 'menu');
+            } else {
+                icon.setAttribute('data-lucide', 'x');
+            }
+            lucide.createIcons(); // Re-render icons after changing attribute
+        });
+        
+        // Hide mobile menu when a link is clicked
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileMenuButton.querySelector('i').setAttribute('data-lucide', 'menu');
+                lucide.createIcons();
+            });
+        });
+
+
+        // Custom Message Box function (replacing alert())
+        function showMessage() {
+            const msgBox = document.getElementById('message-box');
+            msgBox.classList.remove('hidden', 'translate-y-full');
+            msgBox.classList.add('translate-y-0');
+
+            setTimeout(() => {
+                msgBox.classList.remove('translate-y-0');
+                msgBox.classList.add('translate-y-full');
+                // Use a slight delay before truly hiding to allow transition to finish
+                setTimeout(() => {
+                    msgBox.classList.add('hidden');
+                }, 300); 
+            }, 3000); // Show for 3 seconds
+        }
+    </script>
+</body>
+</html>
